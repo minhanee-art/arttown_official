@@ -1,5 +1,9 @@
 import type { Metadata } from "next";
+import { Jua, Noto_Sans_KR } from "next/font/google";
 import "./globals.css";
+
+const jua = Jua({ weight: "400", subsets: ["latin"], variable: "--font-jua" });
+const noto = Noto_Sans_KR({ subsets: ["latin"], variable: "--font-noto" });
 
 export const metadata: Metadata = {
   title: "미술마을 미술학원 | 아이들의 창의력이 자라는 곳",
@@ -24,7 +28,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="ko">
+    <html lang="ko" className={`${jua.variable} ${noto.variable}`}>
       <body className="antialiased">{children}</body>
     </html>
   );
