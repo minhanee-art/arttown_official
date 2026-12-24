@@ -11,6 +11,7 @@ export const NAV_LINKS = [
   { href: "#video", label: "소개 영상" },
   { href: "#philosophy", label: "교육철학" },
   { href: "#curriculum", label: "커리큘럼" },
+  { href: "#gallery", label: "학생 작품" },
   { href: "#sns", label: "SNS" },
   { href: "#contact", label: "오시는 길" },
 ];

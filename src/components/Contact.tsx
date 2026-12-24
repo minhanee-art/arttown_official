@@ -5,7 +5,7 @@ const link = "py-2 underline decoration-2 underline-offset-6 hover:decoration-4"
 
 export default function Contact() {
   return (
-    <section id="contact" className="border-t-(length:--line) border-ink bg-blue">
+    <section id="contact" className="bg-blue">
       <div className="wrap grid gap-x-20 gap-y-20 py-20 lg:grid-cols-2 lg:py-32">
         <div className="flex flex-col">
           <h2 className="title">상담 문의</h2>

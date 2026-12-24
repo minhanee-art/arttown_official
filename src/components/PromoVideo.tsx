@@ -40,7 +40,7 @@ export default function PromoVideo() {
   };
 
   return (
-    <section id="video" className="border-y-(length:--line) border-ink bg-pink">
+    <section id="video" className="border-b-(length:--line) border-ink bg-pink">
       <div className="wrap grid items-center gap-x-16 gap-y-16 py-20 lg:grid-cols-2 lg:py-28">
         <div>
           <h2 className="title">
